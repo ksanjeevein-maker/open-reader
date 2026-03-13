@@ -1,0 +1,52 @@
+{
+  "name": "tts-open-reader",
+  "private": false,
+  "version": "0.1.0",
+  "description": "Windows-first text-to-speech app with reliable audio playback, pause/resume, and progress control.",
+  "author": "Sanjeeve",
+  "license": "MIT",
+  "homepage": "https://github.com/ksanjeevein-maker/open-reader",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ksanjeevein-maker/open-reader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ksanjeevein-maker/open-reader/issues"
+  },
+  "keywords": [
+    "text-to-speech",
+    "tts",
+    "react",
+    "windows",
+    "accessibility",
+    "audio-player"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:app": "concurrently \"node backend/server.mjs\" \"vite --host 127.0.0.1 --port 4173\"",
+    "server": "node backend/server.mjs",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/node": "^24.12.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.0",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.56.1",
+    "vite": "^8.0.0"
+  }
+}
